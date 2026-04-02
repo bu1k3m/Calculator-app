@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  font-family: sans-serif;
+  min-height: 100vh;
+}
+.container {
+  width: 480px;
+  margin: 50px 10px;
+}
+.button {
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  background-color: darkslategray;
+}
+.button2 {
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  background-color: darkgoldenrod;
+}
+.button3 {
+  width: 70px;
+  height: 50px;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  background-color: lightslategray;
+}
+.score {
+  color: white;
+  background-color: black;
+  font-size: 30px;
+  margin-left: 20px;
+  font-weight: bold;
+}
